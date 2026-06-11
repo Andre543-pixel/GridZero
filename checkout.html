@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Оформлення замовлення - GridZero</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="checkout.css" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="main-header">
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="GridZero" width="250px" class="image" />
+      </a>
+      <nav class="icons">
+        <a href="favorite.html" class="cart-icon-wrapper">
+          <span class="material-icons">favorite</span>
+          <span class="cart-badge" id="fav-badge">0</span>
+        </a>
+        <a href="cart.html" class="cart-icon-wrapper">
+          <span class="material-icons"> shopping_cart </span>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+      </nav>
+    </header>
+
+    <section class="checkout-section">
+      <h2 class="category-title">Оформлення замовлення</h2>
+
+      <div class="checkout-container">
+        <form id="checkout-form" class="checkout-form">
+          <h3>Контактні дані</h3>
+          <div class="input-group">
+            <input type="text" placeholder="Ім'я" required />
+            <input type="text" placeholder="Прізвище" required />
+          </div>
+          <input type="tel" placeholder="Номер телефону (+380...)" required />
+          <input type="email" placeholder="Email" required />
+
+          <h3>Доставка</h3>
+          <select required>
+            <option value="" disabled selected>Оберіть спосіб доставки</option>
+            <option value="np">Нова Пошта (У відділення)</option>
+            <option value="np-courier">Нова Пошта (Кур'єр)</option>
+          </select>
+          <input type="text" placeholder="Місто" required />
+          <input
+            type="text"
+            placeholder="Номер відділення або адреса"
+            required
+          />
+
+          <h3>Оплата</h3>
+          <select required>
+            <option value="card" selected>Карткою онлайн</option>
+            <option value="cod">При отриманні (Накладений платіж)</option>
+          </select>
+
+          <div class="checkout-total">
+            <span>До сплати: </span>
+            <strong id="checkout-total-price">0 грн</strong>
+          </div>
+
+          <button type="submit" class="submit-order-btn">
+            ПІДТВЕРДИТИ ЗАМОВЛЕННЯ
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <div id="success-modal" class="modal-overlay">
+      <div class="modal-content">
+        <h3>Замовлення прийнято!</h3>
+        <p>
+          Дякуємо за покупку. Ми зв'яжемося з вами найближчим часом для
+          підтвердження деталей відправки.
+        </p>
+
+        <div class="modal-actions">
+          <button id="success-modal-close" class="btn-primary">
+            На головну
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="checkout.js"></script>
+  </body>
+</html>

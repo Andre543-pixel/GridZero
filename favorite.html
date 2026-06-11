@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Улюблені товари - GridZero</title>
+    
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="main-header">
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="" width="250px" class="image" />
+      </a>
+      <nav class="icons">
+        <a href="favorite.html" class="cart-icon-wrapper">
+          <span class="material-icons" style="color: #ff0055;">favorite</span>
+          <span class="cart-badge" id="fav-badge">0</span>
+        </a>
+        <a href="cart.html" class="cart-icon-wrapper">
+          <span class="material-icons"> shopping_cart </span>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+      </nav>
+    </header>
+
+    <section class="category-section" style="margin-top: 40px;">
+      <h2 class="category-title">Твої вподобання</h2>
+      
+      <div class="cards-grid" id="favorites-grid">
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="favorite.js"></script>
+  </body>
+</html>
